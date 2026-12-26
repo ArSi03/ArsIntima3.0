@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a89bff"/><stop offset="1" stop-color="#6254c9"/></linearGradient></defs><rect width="128" height="128" rx="34" fill="url(#g)"/><text x="64" y="91" font-family="Arial,sans-serif" font-size="88" font-weight="700" text-anchor="middle" fill="white">A</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6dfaa"/><stop offset=".48" stop-color="#c99b52"/><stop offset="1" stop-color="#78501e"/></linearGradient><radialGradient id="b"><stop stop-color="#211a10"/><stop offset="1" stop-color="#050505"/></radialGradient></defs>
+<rect width="512" height="512" rx="112" fill="url(#b)"/>
+<path d="M25 350 140 270 255 40 410 190 500 110" fill="none" stroke="#8c642d" stroke-width="2" opacity=".45"/>
+<path d="M40 455 180 360 330 455 470 320" fill="none" stroke="#8c642d" stroke-width="2" opacity=".35"/>
+<text x="256" y="350" text-anchor="middle" font-family="Georgia,serif" font-size="360" font-weight="bold" fill="url(#g)" stroke="#f4d18c" stroke-width="2">A</text>
+<path d="M100 385 Q235 210 430 220" fill="none" stroke="url(#g)" stroke-width="13" stroke-linecap="round"/>
+</svg>
