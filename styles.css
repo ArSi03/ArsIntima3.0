@@ -213,3 +213,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .mark-image{display:block;object-fit:cover;border:1px solid rgba(226,190,126,.65);box-shadow:0 7px 22px rgba(0,0,0,.35)}
 
 #runGlobalSearch{margin-top:8px;margin-right:6px}
+
+/* ArsIntima 10.2 — личный кабинет и расширенные профили */
+.cabinet-panel{margin:18px 0;padding:22px;border:1px solid rgba(218,184,119,.28);border-radius:24px;background:linear-gradient(145deg,rgba(211,174,104,.075),rgba(18,17,15,.94));box-shadow:0 16px 45px rgba(0,0,0,.2)}
+.cabinet-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:18px}.cabinet-head h3{font-family:Georgia,serif;font-size:1.65rem;margin:8px 0}.cabinet-seal{display:grid;place-items:center;width:58px;height:58px;border-radius:18px;background:linear-gradient(145deg,#f3dfb2,#b88743);color:#21180d;font: bold 2rem Georgia;box-shadow:0 5px 22px #bd914333}.cabinet-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.cabinet-panel label,.personDialog label{min-width:0}.person-facts{color:#d8c49d;font-size:.92rem;line-height:1.55}.field-help{font-size:.82rem;line-height:1.5;color:#a9a39a}.cabinet-panel .field-help{margin-top:14px}@media(max-width:420px){.cabinet-panel{padding:16px}.cabinet-grid{gap:9px}.cabinet-head h3{font-size:1.4rem}}
