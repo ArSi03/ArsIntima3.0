@@ -172,3 +172,20 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   .overview-kpi{min-height:88px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* ArsIntima 10.0 — premium archive tools */
+.global-search-panel{margin:18px 0 22px;padding:17px;border:1px solid rgba(205,164,91,.25);border-radius:22px;background:linear-gradient(145deg,rgba(197,151,77,.075),rgba(255,255,255,.018));}
+.global-search-panel>label{display:block;margin:0 0 10px;color:#c9ad7b;font-size:.68rem;font-weight:800;letter-spacing:.2em;}
+.global-search-panel input{width:100%;min-height:48px;border:1px solid rgba(211,177,119,.25);border-radius:14px;background:#11100d;color:#f5eddf;padding:12px 14px;font:inherit;}
+.global-search-results{display:grid;gap:8px;margin-top:10px;}
+.search-hint{display:block;color:var(--muted,#aaa39a);font-size:.84rem;padding:5px 2px;}
+.search-count{color:#c9ad7b;font-size:.8rem;padding:2px 3px;}
+.global-hit{text-align:left;display:grid;gap:4px;padding:12px 13px;border:1px solid rgba(205,164,91,.18);border-radius:14px;background:rgba(255,255,255,.025);color:inherit;}
+.global-hit span,.global-hit small{color:var(--muted,#aaa39a);font-size:.75rem;}
+.global-hit strong{font-size:.94rem;color:#f2e7d4;}
+.vault-health{margin:18px 0;padding:17px;border:1px solid rgba(205,164,91,.24);border-radius:18px;background:rgba(191,145,73,.055);}
+.vault-health>strong{display:block;margin-bottom:12px;color:#d9bd8c;}
+.vault-health-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}
+.vault-health-grid span{display:flex;justify-content:space-between;gap:8px;padding:10px;border-radius:11px;background:rgba(255,255,255,.035);font-size:.82rem;color:#b9b1a5;}
+.vault-health-grid b{color:#f3e7d2;}
+.vault-health>small{display:block;margin-top:12px;color:var(--muted,#aaa39a);line-height:1.5;}
